@@ -1,0 +1,16 @@
+package com.staysphere.dto;
+
+import com.staysphere.enums.Role;
+
+import java.time.LocalDateTime;
+
+public record AdminUserResponse(
+        Long id,
+        String fullName,
+        String email,
+        String phoneNumber,
+        Role role,
+        Boolean enabled,
+        LocalDateTime createdAt
+) {
+}
