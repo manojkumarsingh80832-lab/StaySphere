@@ -134,7 +134,7 @@ http://localhost:8080
 Swagger UI:
 
 ```text
-http://localhost:8080/swagger-ui/index.html
+(http://localhost:8080/swagger-ui.html)
 ```
 
 Swagger provides interactive documentation for exploring and testing REST APIs.
